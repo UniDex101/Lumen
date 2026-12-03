@@ -1,0 +1,7 @@
+[mod]
+id = "tier3_worldgen_demo"
+name = "Tier 3 Worldgen, Multi-Layer Ores & Networking Demo"
+version = "0.1.0"
+main = "init.luau"
+authors = ["Lumen"]
+description = "Demonstrates multi-layer resource-pack-compatible ores, cross-mod #stone tint inheritance, custom Backrooms dimension, biomes, Lumen.net payloads & SHA-256 mod fingerprinting."

@@ -1,0 +1,5 @@
+[mod]
+id = "generator"
+name = "Lumen Generator"
+version = "0.1.0"
+entry = "init.lua"

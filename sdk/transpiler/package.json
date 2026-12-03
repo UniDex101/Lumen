@@ -1,0 +1,10 @@
+{
+  "name": "lumen-sdk-transpiler",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "typescript": "^6.0.2",
+    "typescript-to-lua": "^1.37.5"
+  }
+}

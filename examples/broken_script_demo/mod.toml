@@ -1,0 +1,7 @@
+[mod]
+id = "broken_script_demo"
+name = "Broken Script & Carpet Fake Player Horror Demo"
+version = "0.1.0"
+entry = "init.luau"
+authors = ["Lumen"]
+description = "Demonstrates ALL Tier 2 Horror / ARG / Dweller APIs: Carpet-style fake players ('Null' with freeze_on_sight & block placement), Tall Dweller custom entity, VHS scanlines & glitch HUD, fog, camera shake, procedural audio, boss bar, obfuscated chat, and custom /null slash command."

@@ -1,0 +1,6 @@
+[mod]
+id = "power_demo"
+name = "Lumen Power Demo"
+version = "0.1.0"
+entry = "init.lua"
+description = "Complete generator -> cable -> powered crusher example built on Lumen."

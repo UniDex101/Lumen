@@ -1,0 +1,9 @@
+id = "lumen_showcase"
+name = "Lumen Kitchen Sink Showcase"
+version = "0.1.0"
+description = "A Lumen content mod for Sunrise"
+authors = ["Lumen"]
+license = "MPL-2.0"
+api = "0.2"
+side = "both"
+served_by = "lumen"

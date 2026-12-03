@@ -1,0 +1,7 @@
+[mod]
+id = "ts_crusher"
+name = "Electric Crusher (Custom GUI Demo)"
+version = "0.1.0"
+entry = "init.luau"
+exports = ["crusher_api"]
+description = "Luau demo with a custom machine GUI, energy/progress bars, clickable button, and cross-mod interop."

@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["ESNext"],
+    "strict": true,
+    "rootDir": "./ts",
+    "outDir": "./data/lumen_showcase/lumen"
+  },
+  "tstl": {
+    "luaTarget": "Luau",
+    "extension": ".luau",
+    "luaLibImport": "require-minimal",
+    "noImplicitGlobalVariables": true,
+    "noImplicitSelf": true,
+    "noHeader": true
+  },
+  "include": ["lumen.d.ts", "ts/**/*.ts"]
+}

@@ -1,0 +1,9 @@
+/target/
+/sdk/target/
+/examples/*/target/
+/.sunrise/
+/sdk/transpiler/node_modules/
+/config/
+/test.log
+*.smod
+.DS_Store

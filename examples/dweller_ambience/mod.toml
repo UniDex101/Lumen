@@ -1,0 +1,6 @@
+[mod]
+id = "dweller_ambience"
+name = "Dweller Ambience Example"
+version = "0.1.0"
+entry = "init.lua"
+description = "Minimal atmospheric horror example using darkness/night detection, spatial whispers, and FOV dread."

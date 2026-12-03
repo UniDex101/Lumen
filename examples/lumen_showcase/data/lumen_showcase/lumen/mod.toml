@@ -1,0 +1,13 @@
+[mod]
+id = "lumen_showcase"
+name = "Lumen Kitchen Sink Showcase"
+version = "0.1.0"
+entry = "init.luau"
+authors = ["Lumen"]
+exports = ["showcase_api"]
+description = "Hybrid TypeScript + Luau showcase testing blocks, items, fluids, EU/t networks, wireless wormholes, custom GUIs, recipes, entities, fake players, audio, HUD, worldgen, net, and storage."
+
+[[keybinds]]
+id = "panic_clear"
+label = "Clear Showcase Horror"
+key = "k"

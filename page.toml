@@ -1,0 +1,11 @@
+summary = "Sandboxed Luau scripting bridge and safe content mod host for Sunrise."
+description = """
+Lumen is a native Sunrise bridge that lets content mods and server packs add blocks, items, machines, custom GUIs, worldgen, audio, and gameplay events using strictly sandboxed Luau (.luau / .lua) scripts with built-in resource and kid-safety limits.
+
+Mods packaged with served_by = "lumen" run inside their own isolated namespace without requiring a Rust toolchain, and can be safely audited or panic-muted in-game.
+"""
+categories = ["library", "utility"]
+
+[[screenshots]]
+path = "page/banner.png"
+caption = "Lumen sandboxed Luau scripting bridge for Sunrise"

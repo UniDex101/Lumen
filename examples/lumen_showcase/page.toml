@@ -1,0 +1,11 @@
+# Before releasing, write a summary (>= 25 chars) and description (>= 125 chars),
+# and attach at least one screenshot under page/.
+summary = "Lumen Kitchen Sink Showcase — built with Lumen SDK for Sunrise"
+description = """
+Lumen Kitchen Sink Showcase is a sandboxed Sunrise content mod powered by Project Lumen.
+Customize blocks, items, machines, GUIs, events, and commands in TypeScript or Luau.
+"""
+# categories = ["utility"]
+# [[screenshots]]
+# path = "page/screenshot.png"
+# caption = "In-game preview"

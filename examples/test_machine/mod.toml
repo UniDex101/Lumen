@@ -1,0 +1,5 @@
+[mod]
+id = "test_machine"
+name = "Test Machine"
+version = "0.1.0"
+entry = "init.lua"

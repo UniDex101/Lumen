@@ -1,0 +1,8 @@
+[mod]
+id = "gt_wireless"
+name = "GregTech Wireless & Fluid Logistics Demo"
+version = "0.1.0"
+entry = "init.luau"
+authors = ["Lumen"]
+description = "Demonstrates Tier 1 Tech APIs: EU/t generators, isolated 3-medium cached pipes/cables, GregTech wireless wormhole transmitters with chunk loading, custom fluids, wrenches, vanilla recipes/tags/loot, and persistent storage."
+exports = ["gt_grid"]

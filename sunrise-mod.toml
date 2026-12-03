@@ -1,0 +1,15 @@
+id = "lumen"
+name = "Lumen"
+version = "0.1.0"
+description = "Sandboxed Luau scripting bridge for Sunrise"
+authors = ["UniDex101"]
+license = "MPL-2.0"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+sunrise = "814d486a73389a36d02a4e5b1e04e43edd13a439"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+serves_content = true
